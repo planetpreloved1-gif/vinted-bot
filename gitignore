@@ -1,0 +1,31 @@
+# Environment variables (NEVER commit these!)
+.env
+
+# Bot data files
+seen_items.txt
+seen_jellycats.txt
+seen_jellycats.db
+seen_jellycats.db-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+seen_jellycats.db
+seen_jellycats.db-journal
